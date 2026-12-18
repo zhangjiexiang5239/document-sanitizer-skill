@@ -1,0 +1,7 @@
+.dev/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+document-sanitizer-data/
+.ruff_cache/
